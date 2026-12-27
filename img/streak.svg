@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="195" viewBox="0 0 500 195" role="img" aria-labelledby="title" font-family="'Segoe UI', Ubuntu, sans-serif" text-anchor="middle">
-  <title id="title">1.022 contribuições; streak atual de 8 semanas; maior streak de 13 semanas</title>
+  <title id="title">1.018 contribuições; streak atual de 8 semanas; maior streak de 13 semanas</title>
   <rect x=".5" y=".5" width="499" height="194" rx="20" fill="#000" stroke="#ffa726"/>
   <path d="M167 28v142M333 28v142" stroke="#ffa726"/>
-  <text x="83.5" y="80" font-size="28" font-weight="700" fill="#ffa726">1.022</text>
+  <text x="83.5" y="80" font-size="28" font-weight="700" fill="#ffa726">1.018</text>
   <text x="83.5" y="116" font-size="14" fill="#ffd95b">Total de contribuições</text>
-  <text x="83.5" y="146" font-size="12" fill="#ffd95b">8 abr 2021 - hoje</text>
+  <text x="83.5" y="146" font-size="12" fill="#ffd95b">9 abr 2021 - hoje</text>
   <circle cx="250" cy="71" r="40" fill="none" stroke="#ffa726" stroke-width="5"/>
   <circle cx="250" cy="31" r="16" fill="#000"/>
   <path transform="translate(238 17)" fill="#ff530e" d="M13.5.67s.74 2.65.74 4.8c0 2.06-1.35 3.73-3.41 3.73-2.07 0-3.63-1.67-3.63-3.73l.03-.36C5.21 7.51 4 10.62 4 14c0 4.42 3.58 8 8 8s8-3.58 8-8C20 8.61 17.41 3.8 13.5.67zM11.71 19c-1.78 0-3.22-1.4-3.22-3.14 0-1.62 1.05-2.76 2.81-3.12 1.77-.36 3.6-1.21 4.62-2.58.39 1.29.59 2.65.59 4.04 0 2.65-2.15 4.8-4.8 4.8z"/>
