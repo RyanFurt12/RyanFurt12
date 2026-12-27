@@ -9,18 +9,18 @@ Technology Specialist na **Monks**, trabalhando com tracking e analytics para we
 
 ### 🔥 Stack
 
-![Google Tag Manager](https://img.shields.io/badge/GTM-1a1a1a?style=for-the-badge&logo=googletagmanager&logoColor=F78B47)
-![GA4](https://img.shields.io/badge/GA4-1a1a1a?style=for-the-badge&logo=googleanalytics&logoColor=F78B47)
-![Firebase](https://img.shields.io/badge/Firebase-1a1a1a?style=for-the-badge&logo=firebase&logoColor=F78B47)
-![AppsFlyer](https://img.shields.io/badge/AppsFlyer-1a1a1a?style=for-the-badge)
-![BigQuery](https://img.shields.io/badge/BigQuery-1a1a1a?style=for-the-badge&logo=googlebigquery&logoColor=F78B47)
+![Google Tag Manager](./img/badges/gtm.svg)
+![GA4](./img/badges/ga4.svg)
+![Firebase](./img/badges/firebase.svg)
+![AppsFlyer](./img/badges/appsflyer.svg)
+![BigQuery](./img/badges/bigquery.svg)
 <br>
-![JavaScript](https://img.shields.io/badge/JavaScript-1a1a1a?style=for-the-badge&logo=javascript&logoColor=F78B47)
-![TypeScript](https://img.shields.io/badge/TypeScript-1a1a1a?style=for-the-badge&logo=typescript&logoColor=F78B47)
-![Node.js](https://img.shields.io/badge/Node.js-1a1a1a?style=for-the-badge&logo=nodedotjs&logoColor=F78B47)
-![React](https://img.shields.io/badge/React-1a1a1a?style=for-the-badge&logo=react&logoColor=F78B47)
-![Next.js](https://img.shields.io/badge/Next.js-1a1a1a?style=for-the-badge&logo=nextdotjs&logoColor=F78B47)
-![Playwright](https://img.shields.io/badge/Playwright-1a1a1a?style=for-the-badge)
+![JavaScript](./img/badges/javascript.svg)
+![TypeScript](./img/badges/typescript.svg)
+![Node.js](./img/badges/nodejs.svg)
+![React](./img/badges/react.svg)
+![Next.js](./img/badges/nextjs.svg)
+![Playwright](./img/badges/playwright.svg)
 
 ### 🔥 Projetos
 
@@ -32,10 +32,10 @@ Technology Specialist na **Monks**, trabalhando com tracking e analytics para we
 
 <div align="center">
   <br>
-  <a href="https://git.io/streak-stats"><img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=RyanFurt12&theme=great-gatsby&border_radius=20&card_width=500&locale=pt_BR&date_format=M%20j%5B%2C%20Y%5D&mode=weekly&fire=FF530E"></a>
+  <img alt="GitHub Streak" src="./img/streak.svg">
   <br><br>
-  <a href="https://www.linkedin.com/in/ryanfurtadoa/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-F78B47?style=for-the-badge"></a>
-  <a href="https://www.instagram.com/ryanfurt_12/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-FF530E?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/ryanfurtadoa/"><img alt="LinkedIn" src="./img/badges/linkedin.svg"></a>
+  <a href="https://www.instagram.com/ryanfurt_12/"><img alt="Instagram" src="./img/badges/instagram.svg"></a>
 </div>
 
 <img alt="" width="100%" src="./img/fogo.png">
